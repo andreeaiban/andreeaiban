@@ -7,7 +7,7 @@
 
 ⊹˚. ♡.𖥔 ݁ ˖ ˚ 𝜗𝜚˚⋆｡☆⊹˚. ♡.𖥔 ݁ ˖ ˚ 𝜗𝜚˚⋆｡☆⊹˚. ♡.𖥔 ݁ ˖ ˚ 𝜗𝜚˚⋆｡☆⊹˚. ♡.𖥔 ݁ ˖ ˚ 𝜗𝜚˚⋆｡☆⊹˚. ♡.𖥔 ݁ ˖ ˚ 𝜗𝜚˚⋆｡☆⊹˚. ♡.𖥔 ݁ ˖ ˚ 𝜗𝜚˚⋆｡☆⊹˚. ♡.𖥔 ݁ ˖ ˚ 𝜗𝜚˚⋆｡☆⊹˚. ♡.𖥔 ݁ ˖ ˚
 
-Hi, I'm Andreea, a Cybersecurity Professional — this is my technical project portfolio ˃̵ᴗ˂̵
+Hi, I'm Andreea, a Cybersecurity Professional, this is my technical project portfolio.
 
 Here you'll find my security-focused work alongside the software engineering projects behind it, since building secure systems takes both.
 
