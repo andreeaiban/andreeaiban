@@ -1,6 +1,5 @@
 <div align="center">
 
-<img src="fd1d0c98-d460-4696-9bcc-52015433298f.png" width="100%">
 
 #
 
@@ -12,12 +11,6 @@ Hi, I'm Andreea, a Cybersecurity Professional — this is my technical project p
 
 Here you'll find my security-focused work alongside the software engineering projects behind it, since building secure systems takes both.
 
-```
-∧,,,∧
-(  ̳• · • ̳)
-/    づ♡
-
-```
 
 ⊹˚. ♡.𖥔 ݁ ˖ ˚ 𝜗𝜚˚⋆｡☆⊹˚. ♡.𖥔 ݁ ˖ ˚ 𝜗𝜚˚⋆｡☆⊹˚. ♡.𖥔 ݁ ˖ ˚ 𝜗𝜚˚⋆｡☆⊹˚. ♡.𖥔 ݁ ˖ ˚ 𝜗𝜚˚⋆｡☆⊹˚. ♡.𖥔 ݁ ˖ ˚ 𝜗𝜚˚⋆｡☆⊹˚. ♡.𖥔 ݁ ˖ ˚ 𝜗𝜚˚⋆｡☆⊹˚. ♡.𖥔 ݁ ˖ ˚ 𝜗𝜚˚⋆｡☆⊹˚. ♡.𖥔 ݁ ˖ ˚ 𝜗𝜚
 
