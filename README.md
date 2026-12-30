@@ -1,90 +1,45 @@
-<div align="center">
+# Andreea Iban
 
+**Cybersecurity professional with a software engineering background**
 
-#
+I focus on security operations: detecting, investigating and responding to threats. I also build software, because systems are easier to defend when you understand how they are made. This profile brings both sides together.
 
-### 
+**[View my portfolio](https://andreeaiban.github.io/)** &nbsp;·&nbsp; [All repositories](https://github.com/andreeaiban?tab=repositories)
 
-⊹˚. ♡.𖥔 ݁ ˖ ˚ 𝜗𝜚˚⋆｡☆⊹˚. ♡.𖥔 ݁ ˖ ˚ 𝜗𝜚˚⋆｡☆⊹˚. ♡.𖥔 ݁ ˖ ˚ 𝜗𝜚˚⋆｡☆⊹˚. ♡.𖥔 ݁ ˖ ˚ 𝜗𝜚˚⋆｡☆⊹˚. ♡.𖥔 ݁ ˖ ˚ 𝜗𝜚˚⋆｡☆⊹˚. ♡.𖥔 ݁ ˖ ˚ 𝜗𝜚˚⋆｡☆⊹˚. ♡.𖥔 ݁ ˖ ˚ 𝜗𝜚˚⋆｡☆⊹˚. ♡.𖥔 ݁ ˖ ˚
+## Areas of focus
 
-Hi, I'm Andreea, a Cybersecurity Professional, this is my technical project portfolio.
+| Area | Skills |
+| --- | --- |
+| **Security operations** | Log analysis, SIEM tools, incident detection and triage |
+| **Network traffic analysis** | Wireshark, packet capture, protocol-level inspection |
+| **Web application security** | XSS, SQL injection, CSRF, authentication bypass, OWASP-based assessments |
+| **Penetration testing** | Reconnaissance, scanning, exploitation, privilege escalation, reporting |
+| **Programming** | Python, Java, JavaScript, SQL |
 
-Here you'll find my security-focused work alongside the software engineering projects behind it, since building secure systems takes both.
+## Certification and training
 
+- TryHackMe Security Analyst Level 1 (SAL1)
+- More than 100 hands-on rooms and machines completed on TryHackMe and Hack The Box
 
-⊹˚. ♡.𖥔 ݁ ˖ ˚ 𝜗𝜚˚⋆｡☆⊹˚. ♡.𖥔 ݁ ˖ ˚ 𝜗𝜚˚⋆｡☆⊹˚. ♡.𖥔 ݁ ˖ ˚ 𝜗𝜚˚⋆｡☆⊹˚. ♡.𖥔 ݁ ˖ ˚ 𝜗𝜚˚⋆｡☆⊹˚. ♡.𖥔 ݁ ˖ ˚ 𝜗𝜚˚⋆｡☆⊹˚. ♡.𖥔 ݁ ˖ ˚ 𝜗𝜚˚⋆｡☆⊹˚. ♡.𖥔 ݁ ˖ ˚ 𝜗𝜚˚⋆｡☆⊹˚. ♡.𖥔 ݁ ˖ ˚ 𝜗𝜚
+## Selected projects
 
-</div>
+### Security
 
----
+- **[Internet City](https://andreeaiban.github.io/projects/internet-city.html)**: an interactive city that explains how the internet works, layer by layer, with attacks to launch and stop and security cases to solve. *JavaScript*
+- **[Operating Systems](https://github.com/andreeaiban/Operating_Systems)**: a race condition (CWE-362) reproduced with 200 threads on one bank account, then fixed with `ReentrantLock` and `Condition`. *Java*
+- **[Database Systems](https://github.com/andreeaiban/database)**: an email system with role-based access control, transaction isolation tests and a backup step before data is deleted. *SQL*
+- **[Password Guesser](https://github.com/andreeaiban/PasswordHackProject)**: a brute-force demonstration of why password length matters. *Python*
 
-<div align="center">
+### Software engineering
 
-◈ &nbsp;&nbsp;<a href="#security-engineering">Security Engineering</a>&nbsp;&nbsp; ◈ &nbsp;&nbsp; <a href="#cyber-skills">Cyber Skills</a> &nbsp;&nbsp;◈&nbsp;&nbsp; <a href="#software-engineering">Software Engineering</a> &nbsp;&nbsp;◈
+- **[Index Replication](https://github.com/andreeaiban/Index-Replication)**: turns a written investment request into a small stock portfolio that aims to track the S&P 500, using natural language processing and clustering. Built in the Break Through Tech AI Studio in partnership with JPMorgan Chase. *Python*
+- **[Analysis of Algorithms](https://github.com/andreeaiban/Analysis-of-Algorithms)**: search, sorting, string matching and graph algorithms, implemented and benchmarked with measured runtimes. *Python*
+- **[Pascal Analyzer](https://github.com/andreeaiban/programming_languages)**: a lexer and parser that breaks Pascal code into tokens and checks its grammar. *Java*
+- **[B.A.N.K.A Rewards Store](https://github.com/andreeaiban/B.A.N.K-Store-Design-Patterns-)**: a five-person team project built around five design patterns, with unit and component tests. *Java*
+- **[Data Structures](https://github.com/andreeaiban/Data-Structures)**: stacks, queues and a binary search tree built from raw nodes and used in a banking application. *Java*
 
-</div>
-
----
-
-<h2 id="security-engineering" align="center">Security Engineering</h2>
-
-- 🔓 **[Password Hack](https://github.com/andreeaiban/PasswordHackProject)** — ethical penetration testing project analyzing password vulnerabilities through simulated attacks
-- ⚙️ **[Operating Systems](https://github.com/andreeaiban/Operating_Systems)** — a deliberate race-condition demo: the same shared bank account implemented once unsynchronized (broken under concurrent load) and once fixed with `ReentrantLock`/`Condition`, plus a thread-safe producer-consumer queue
-- 🗄️ **[Database Systems](https://github.com/andreeaiban/database)** — role-based access control built from scratch (`CREATE ROLE` / `GRANT` / `REVOKE`), transaction isolation testing, and a backup-before-destroy recovery pattern
-
----
-
-<h2 id="cyber-skills" align="center">Cyber Skills</h2>
-
-```bash
-┌──(andreea㉿portfolio)-[~/cyber-skills]
-└─$ whoami --verbose
-
-[+] training_hours ..... 100+ rooms & boxes cleared (TryHackMe / HackTheBox)
-
-└─$ cat skillset.log
-
-[✓] pentest_methodology ... recon → scanning → exploitation → privesc → reporting
-[✓] web_app_security ...... XSS, SQLi, CSRF, auth bypass, OWASP-class assessments
-[✓] soc_blue_team .......... log analysis, SIEM tooling, incident detection & triage
-[✓] traffic_analysis ...... Wireshark, packet capture, protocol-level inspection
-
-└─$ cat certifications.log
-
-[✓] TryHackMe — Certified SOC Level 1 Analyst (SAL1)
-
-└─$ _
-```
-
----
-
-<h2 id="software-engineering" align="center">Software Engineering</h2>
-
-- 📊 **[Index Replication](https://github.com/andreeaiban/Index-Replication)** — NLP + ML portfolio optimizer built through BreakThrough Tech AI Studio in partnership with JPMorgan Chase; parses natural-language investment requests and clusters correlated stocks to replicate index performance
-- 🏦 **[B.A.N.K Store](https://github.com/andreeaiban/B.A.N.K-Store-Design-Patterns-)** — a 5-person team project implementing Singleton, Decorator, Observer, Factory, and Strategy design patterns, backed by real unit and component test coverage
-- 🧮 **[Analysis of Algorithms](https://github.com/andreeaiban/Analysis-of-Algorithms)** — empirical benchmarking (not just theory) of search, sort, string-matching, and graph algorithms, with measured runtime data and correctness verification
-- 🧱 **[Data Structures](https://github.com/andreeaiban/Data-Structures)** — stacks, queues, and a binary search tree built from raw nodes, applied in a dual-lookup (array + BST) banking application
-
----
+<br>
 
 <div align="center">
-
-⊹˚. ♡.𖥔 ݁ ˖ ˚ 𝜗𝜚˚⋆｡☆
-
-<pre>
-⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣎⠱⣲⠀⠀⠀⠀⠀⠀⠀
-⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⡠⠤⠒⠒⠒⠒⠤⢄⣈⠈⠁⠀⠀⠀⠀⠀⠀⠀
-⠀⠀⠀⠀⠀⠀⠀⢀⡤⠒⠝⠉⠀⠀⠀⠀⠀⠀⠀⠀⠀⠉⠲⢄⡀⠀⠀⠀⠀⠀
-⠀⠀⠀⠀⠀⢀⡴⠋⠀⠀⠀⠀⣀⠀⠀⠀⠀⠀⠀⢠⣢⠐⡄⠀⠉⠑⠒⠒⠒⣄
-⠀⠀⠀⣀⠴⠋⠀⠀⠀⡎⢀⣘⠿⠀⠀⢠⣀⢄⡦⠀⣛⣐⢸⠀⠀⠀⠀⠀⠀⢘
-⡠⠒⠉⠀⠀⠀⠀⠀⡰⢅⠣⠤⠘⠀⠀⠀⠀⠀⠀⢀⣀⣤⡋⠙⠢⢄⣀⣀⡠⠊
-⢇⠀⠀⠀⠀⠀⢀⠜⠁⠀⠉⡕⠒⠒⠒⠒⠒⠛⠉⠹⡄⣀⠘⡄⠀⠀⠀⠀⠀⠀
-⠀⠑⠂⠤⠔⠒⠁⠀⠀⡎⠱⡃⠀⠀⡄⠀⠄⠀⠀⠠⠟⠉⡷⠁⠀⠀⠀⠀⠀⠀
-⠀⠀⠀⠀⠀⠀⠀⠀⠀⠹⠤⠤⠴⣄⡸⠤⣄⠴⠤⠴⠄⠼⠀⠀⠀⠀⠀⠀⠀⠀
-</pre>
-
-<sub>STATUS: SECURE &nbsp;✦&nbsp; SYSTEM ONLINE</sub>
-
-<img src="https://raw.githubusercontent.com/andreeaiban/andreeaiban/main/7IjS.gif" width="500" alt="Animated footer">
-
+  <img src="https://raw.githubusercontent.com/andreeaiban/andreeaiban/main/7IjS.gif" width="500" alt="Kitten watching code on a laptop">
 </div>
