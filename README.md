@@ -62,11 +62,6 @@ Everything here comes from my repositories. Select a badge to see the code.
   <a href="https://github.com/andreeaiban/GroceryGO"><img src="https://img.shields.io/badge/Express-1f2f4d?style=flat-square&amp;logo=express&amp;logoColor=white" height="26" alt="Express"></a>
 </p>
 
-## Certification and training
-
-- TryHackMe Security Analyst Level 1 (SAL1)
-- More than 100 hands-on rooms and machines completed on TryHackMe and Hack The Box
-
 ## Selected projects
 
 ### Security
