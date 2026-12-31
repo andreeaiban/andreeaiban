@@ -2,8 +2,6 @@
 
 **Cybersecurity professional with a software engineering background**
 
-I focus on security operations: detecting, investigating and responding to threats. I also build software, because systems are easier to defend when you understand how they are made. This profile brings both sides together.
-
 **[View my portfolio](https://andreeaiban.github.io/)** &nbsp;·&nbsp; [All repositories](https://github.com/andreeaiban?tab=repositories)
 
 ## Skills
